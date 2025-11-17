@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Search Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Job Search App</h1>
+
+    <form id="job-form">
+      <input
+        type="text"
+        id="query"
+        placeholder="Search job title..."
+        required
+      />
+      <input
+        type="text"
+        id="country"
+        placeholder="Enter location..."
+        required
+      />
+      <button type="submit">Search Jobs</button>
+    </form>
+
+    <p id="loading" style="display: none">Loading...</p>
+
+    <h2>Job Results:</h2>
+    <div id="job-results" class="job-container"></div>
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- Link Main Script -->
+    <script src="./script.js"></script>
+  </body>
+</html>
